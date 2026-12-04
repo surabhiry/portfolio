@@ -1,0 +1,15 @@
+{
+  "title": "Your Name — Photography",
+  "accent": "#b80000",
+  "heroSeconds": 4,
+  "intro": [
+    "I’m a photographer who keeps memories. I don’t photograph places, I photograph what it felt like to be there: a light that lasted ten minutes, a stranger’s gesture, a quiet I wanted to keep.",
+    "Every picture here comes with the story behind it. Open one and read it."
+  ],
+  "contact": {
+    "headline": "Say hello",
+    "email": "your@email.com",
+    "instagram": "yourhandle",
+    "location": "Pune, India"
+  }
+}

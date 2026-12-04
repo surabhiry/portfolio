@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Photography</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap" id="top">
+  <nav><a href="#work">Gallery</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="pair" id="hero"></div>
+  <div class="intro" id="about"></div>
+  <div id="work"></div>
+  <div class="contact" id="contact"></div>
+</div>
+
+<div id="story" role="dialog" aria-modal="true" aria-label="Photograph story">
+  <div class="ctl"><button id="prev">Prev</button><button id="next">Next</button><button id="close">Close</button></div>
+  <div class="img"><img id="sImg" alt=""></div>
+  <div class="txt"><div class="meta" id="sMeta"></div><h3 id="sTitle"></h3><p id="sNote"></p><div class="set" id="sSet"></div></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
