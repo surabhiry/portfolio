@@ -74,6 +74,9 @@
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .06 });
   document.querySelectorAll('.reveal').forEach(r => io.observe(r));
 
+  document.addEventListener('contextmenu', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+  document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+
   /* ── story view ── */
   const story = $('story'); let cur = 0;
   function fill(i) {
